@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anudeep | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">ANUDEEP</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <h1>Hi, I'm <span class="highlight">Anudeep</span></h1>
+        <p>Full-Stack Developer & Creative Problem Solver</p>
+        <a href="#contact" class="cta-button">Get In Touch</a>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I'm passionate about building beautiful and functional web applications. With expertise in JavaScript, React, Node.js, and Python, I create solutions that solve real-world problems.</p>
+            <div class="skills">
+                <span class="skill">HTML/CSS</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">React</span>
+                <span class="skill">Node.js</span>
+                <span class="skill">Python</span>
+                <span class="skill">MongoDB</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+            <div class="contact-links">
+                <a href="mailto:anudeep@example.com" class="contact-btn">📧 Email</a>
+                <a href="#" class="contact-btn">💼 LinkedIn</a>
+                <a href="#" class="contact-btn">🐙 GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <button id="chat-toggle" class="chat-symbol" title="Open Chat">💬</button>
+
+    <div id="chat-container" class="hidden">
+        <div id="chat-header">
+            <span>Chat Assistant</span>
+            <button id="close-chat" class="close-btn">&times;</button>
+        </div>
+        <div id="chat-box"></div>
+        <div class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Ask me something...">
+            <button onclick="sendMessage()" class="send-btn">→</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
